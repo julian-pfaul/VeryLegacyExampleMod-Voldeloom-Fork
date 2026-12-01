@@ -1,18 +1,18 @@
 [
   {
-    "modid": "examplemod",
-    "name": "ExampleMod",
-    "description": "Example very legacy forge mod.",
+    "modid": "craftingtableonastick",
+    "name": "Crafting Table on a Stick",
+    "description": "This adds the well known tool 'Crafting Table on a Stick' into 1.6.4 Minecraft!",
     "version": "${version}",
     "mcversion": "1.6.4",
-    "url": "addyoururl.invalid",
-    "updateUrl": "addyourupdatefile.json",
+    "url": "",
+    "updateUrl": "",
     "authorList": [
-      "Author"
+      "Julian Pfaul"
     ],
     "credits": "Unascribe & Quat, who develops the Voldeloom",
     "logoFile": "logo.png",
-    "screenshots": [],
+    "screenshots": ["screenshots/2026-11-29_21.59.24.png", "screenshots/2026-11-29_22.00.04.png", "screenshots/2026-11-29_22.00.31.png", "screenshots/2026-11-29_22.16.32.png"],
     "dependencies": []
   }
 ]
