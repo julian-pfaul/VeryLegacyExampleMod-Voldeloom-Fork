@@ -26,7 +26,7 @@ public class ContainerCraftingTableOnAStick extends ContainerWorkbench {
                 if (itemStack.getItem() instanceof CraftingTableOnAStickItem) {
                     int metadata = itemStack.getItemDamage();
 
-                    if (metadata == CraftingTableOnAStickItem.METADATA_TABLE_ATTEMPT_OPEN) {
+                    if (metadata == CraftingTableOnAStickItem.METADATA_TABLE_OPEN) {
                         Slot lockedSlot = new LockedSlot(slot);
 
                         return super.addSlotToContainer(lockedSlot);
