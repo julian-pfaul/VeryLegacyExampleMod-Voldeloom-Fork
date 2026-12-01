@@ -9,12 +9,8 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.world.World;
 
 public class ContainerCraftingTableOnAStick extends ContainerWorkbench {
-    private World worldRef;
-
     public ContainerCraftingTableOnAStick(InventoryPlayer inventory, World world) {
         super(inventory, world, 0, 0, 0);
-
-        this.worldRef = world;
     }
 
     @Override
@@ -40,8 +36,9 @@ public class ContainerCraftingTableOnAStick extends ContainerWorkbench {
 
     @Override
     public void onContainerClosed(EntityPlayer player) {
-        if (!this.worldRef.isRemote && player instanceof EntityPlayerMP) {
-            EntityPlayerMP serverPlayer = (EntityPlayerMP) player;
+        if (!player.isClientWorld()) {
+            @SuppressWarnings("UnnecessaryLocalVariable")
+            EntityPlayer serverPlayer = player;
 
             ItemStack cursorItemStack = serverPlayer.inventory.getItemStack();
 
@@ -71,7 +68,11 @@ public class ContainerCraftingTableOnAStick extends ContainerWorkbench {
                 }
             }
 
-            serverPlayer.sendContainerToPlayer(serverPlayer.inventoryContainer);
+            if (player instanceof EntityPlayerMP) {
+                EntityPlayerMP entityPlayerMP = (EntityPlayerMP) serverPlayer;
+
+                entityPlayerMP.sendContainerToPlayer(serverPlayer.inventoryContainer);
+            }
         }
     }
 

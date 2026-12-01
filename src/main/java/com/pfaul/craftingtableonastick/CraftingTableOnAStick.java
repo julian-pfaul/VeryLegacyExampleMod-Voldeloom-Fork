@@ -17,6 +17,8 @@ import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.common.Configuration;
+import net.minecraftforge.common.ForgeInternalHandler;
+import net.minecraftforge.common.network.ForgeNetworkHandler;
 
 import static net.minecraft.block.Block.soundWoodFootstep;
 

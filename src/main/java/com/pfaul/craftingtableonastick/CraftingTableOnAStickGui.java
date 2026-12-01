@@ -3,16 +3,14 @@ package com.pfaul.craftingtableonastick;
 import net.minecraft.client.gui.inventory.GuiContainer;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.entity.player.InventoryPlayer;
-import net.minecraft.inventory.Slot;
-import net.minecraft.item.ItemStack;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.World;
 import org.lwjgl.opengl.GL11;
 
-public class GuiCraftingTableOnAStick extends GuiContainer {
+public class CraftingTableOnAStickGui extends GuiContainer {
     private static final ResourceLocation craftingTableGuiTextures = new ResourceLocation("textures/gui/container/crafting_table.png");
 
-    public GuiCraftingTableOnAStick(InventoryPlayer inventory, World world) {
+    public CraftingTableOnAStickGui(InventoryPlayer inventory, World world) {
         super(new ContainerCraftingTableOnAStick(inventory, world));
 
 

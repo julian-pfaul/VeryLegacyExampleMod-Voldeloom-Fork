@@ -1,7 +1,6 @@
 package com.pfaul.craftingtableonastick;
 
 import cpw.mods.fml.common.network.IGuiHandler;
-import net.minecraft.client.gui.Gui;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.world.World;
 
@@ -20,7 +19,7 @@ public class CraftingTableOnAStickGuiHandler implements IGuiHandler {
     @Override
     public Object getClientGuiElement(int modGuiID, EntityPlayer player, World world, int x, int y, int z) {
         if (modGuiID == CRAFTING_TABLE_ON_A_STICK_GUI_ID) {
-            return new GuiCraftingTableOnAStick(player.inventory, world);
+            return new CraftingTableOnAStickGui(player.inventory, world);
         }
 
         return null;
